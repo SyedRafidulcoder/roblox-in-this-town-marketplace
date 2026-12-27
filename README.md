@@ -29,8 +29,18 @@ session (see below), guided step by step, with code for the spots where things s
 - Tested on Windows.
 
 ## Install
-Copy this folder to `~/.claude/skills/roblox-in-this-town/` (or into your project's `.claude/skills/`). Then tell Claude:
+In Claude Code:
+
+```
+/plugin marketplace add SyedRafidulcoder/roblox-in-this-town-marketplace
+/plugin install roblox-in-this-town@roblox-in-this-town-marketplace
+```
+
+Restart Claude Code if the skill does not show up. Then tell Claude:
 *"Help me make Roblox story shorts"*, or paste your story: *"Make an In This Town short: In this town, ..."*.
+
+Without the plugin system: copy the folder `skills/roblox-in-this-town/` to `~/.claude/skills/roblox-in-this-town/`
+(or into your project's `.claude/skills/`).
 
 ## What happens
 **The first time (once):** Claude checks your setup and builds your own small toolkit in your project folder: the Studio connection,
@@ -55,18 +65,18 @@ In the author's runs, once the toolkit existed, a 74 s video with 4 places took 
 ## What's inside
 | File | What it is |
 |---|---|
-| `SKILL.md` | Principles, what is fixed and what is free, the workflow step by step, the time and token budget |
-| `references/styles.md` | The style menu: options per area, marked tested / seen in hits / possible |
-| `references/viral_patterns.md` | What viral shorts do and weak ones do not (story, hook, places, camera, look, cast, faces, captions, sound) |
-| `references/story.md` | Story structure, writing rules, the hook check |
-| `references/directing.md` | Staging: how to show each sentence so it is funny, exciting, mysterious, eerie or warm, without changing the story |
-| `references/camera_and_shots.md` | Shot size per sentence, when to move and when to cut, distances, 9:16 framing, staging for the camera |
-| `references/world_and_light.md` | Building places from Creator Store kits safely, filling them with life, light per mood, colour |
-| `references/characters_and_faces.md` | Dressing characters by code, the hero and side characters, drawing your own face set, using faces well |
-| `references/animation_and_effects.md` | Animation, acting, props, flicker-free effects, comic stickers |
-| `references/pipeline.md` | How the toolkit fits together, with code for the spots where things silently go wrong |
-| `references/troubleshooting.md` | Every bug hit so far: what you see, why, what to do |
-| `references/craft.md` | Film craft research with sources (cutting, moves, framing math, acting, light) |
+| `skills/roblox-in-this-town/SKILL.md` | Principles, what is fixed and what is free, the workflow step by step, the time and token budget |
+| `skills/roblox-in-this-town/references/styles.md` | The style menu: options per area, marked tested / seen in hits / possible |
+| `skills/roblox-in-this-town/references/viral_patterns.md` | What viral shorts do and weak ones do not (story, hook, places, camera, look, cast, faces, captions, sound) |
+| `skills/roblox-in-this-town/references/story.md` | Story structure, writing rules, the hook check |
+| `skills/roblox-in-this-town/references/directing.md` | Staging: how to show each sentence so it is funny, exciting, mysterious, eerie or warm, without changing the story |
+| `skills/roblox-in-this-town/references/camera_and_shots.md` | Shot size per sentence, when to move and when to cut, distances, 9:16 framing, staging for the camera |
+| `skills/roblox-in-this-town/references/world_and_light.md` | Building places from Creator Store kits safely, filling them with life, light per mood, colour |
+| `skills/roblox-in-this-town/references/characters_and_faces.md` | Dressing characters by code, the hero and side characters, drawing your own face set, using faces well |
+| `skills/roblox-in-this-town/references/animation_and_effects.md` | Animation, acting, props, flicker-free effects, comic stickers |
+| `skills/roblox-in-this-town/references/pipeline.md` | How the toolkit fits together, with code for the spots where things silently go wrong |
+| `skills/roblox-in-this-town/references/troubleshooting.md` | Every bug hit so far: what you see, why, what to do |
+| `skills/roblox-in-this-town/references/craft.md` | Film craft research with sources (cutting, moves, framing math, acting, light) |
 
 ## Fair play
 - Use your own stories and characters. Never copy another channel's characters, videos or look one to one.

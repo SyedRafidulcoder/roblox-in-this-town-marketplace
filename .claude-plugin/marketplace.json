@@ -1,0 +1,21 @@
+{
+  "name": "roblox-in-this-town-marketplace",
+  "description": "Know-how and workflow for vertical narrated Roblox story shorts, with Claude driving Roblox Studio over MCP.",
+  "owner": {
+    "name": "SyedRafidulcoder"
+  },
+  "plugins": [
+    {
+      "name": "roblox-in-this-town",
+      "source": "./",
+      "description": "Know-how and workflow for vertical narrated Roblox story shorts, with Claude driving Roblox Studio over MCP.",
+      "category": "video",
+      "tags": [
+        "roblox",
+        "shorts",
+        "video",
+        "mcp"
+      ]
+    }
+  ]
+}
